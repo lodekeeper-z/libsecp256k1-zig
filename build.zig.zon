@@ -9,7 +9,7 @@
     .name = .secp256k1,
     .fingerprint = 0xed75d6d9e762dcbe,
     .version = "0.0.3",
-    .minimum_zig_version = "0.15.2",
+    .minimum_zig_version = "0.16.0",
     .dependencies = .{
         .libsecp256k1 = .{
             .url = "https://github.com/bitcoin-core/secp256k1/archive/refs/tags/v0.5.1.tar.gz",
