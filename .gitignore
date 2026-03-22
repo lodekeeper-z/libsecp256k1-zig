@@ -29,3 +29,5 @@ zig-out/
 
 # Misc
 .vscode/
+zig-pkg/
+.zig-cache/
